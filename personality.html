@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personality Check – VibeCheck</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/personality.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION BAR -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="../index.html" class="logo" aria-label="VibeCheck Home">
+        <span class="logo-mark" aria-hidden="true">✦</span>
+        <div>Vibe<span>Check</span></div>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="personality.html" class="active">Personality Check</a></li>
+          <li><a href="mood.html">Mood Checker</a></li>
+          <li><a href="music.html">Music Vibe</a></li>
+          <li><a href="challenge.html">Random Challenge</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE HEADER -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-card bg-purple">
+          <div>
+            <span class="section-badge">Feature 01 · MBTI-Inspired</span>
+            <h1>Personality Check</h1>
+            <p>
+              Explore your personality across four preference dimensions—20 relatable questions leading to one of 16 unique personality profiles.
+            </p>
+          </div>
+          <div class="page-hero-emoji" aria-hidden="true">🪞</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <section class="feature-content">
+      <div class="container">
+        <div class="quiz-layout">
+          <div class="surface-card">
+            <!-- A. QUIZ INTRODUCTION -->
+            <div id="intro-area" class="intro-panel">
+              <span class="intro-emoji" aria-hidden="true">✨</span>
+              <h2>Discover Your Personality</h2>
+              <p class="intro-subtitle">
+                20 questions. 16 possible personality types. One interesting way to discover yourself.
+              </p>
+              <p class="intro-desc">
+                Answer honestly based on what you usually do, not what you think you should do.
+              </p>
+
+              <div class="intro-dimensions">
+                <div class="dim-pill"><span>Questions 1–5</span>Introversion (I) vs Extraversion (E)</div>
+                <div class="dim-pill"><span>Questions 6–10</span>Sensing (S) vs Intuition (N)</div>
+                <div class="dim-pill"><span>Questions 11–15</span>Thinking (T) vs Feeling (F)</div>
+                <div class="dim-pill"><span>Questions 16–20</span>Judging (J) vs Perceiving (P)</div>
+              </div>
+
+              <button type="button" class="btn btn-primary btn-lg" id="start-quiz-btn">
+                Start Quiz <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+
+            <!-- B. QUESTION AREA -->
+            <div id="quiz-area" hidden>
+              <div class="progress-header">
+                <span id="question-counter">Question 1 of 20</span>
+                <span id="progress-percent">0%</span>
+              </div>
+              <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+              </div>
+
+              <span class="quiz-dimension-tag" id="dimension-tag">Introversion vs Extraversion</span>
+              <h2 class="question-title" id="question-text">Loading question...</h2>
+
+              <div class="options-list" id="options-list"></div>
+
+              <div class="quiz-nav">
+                <button type="button" class="btn btn-ghost" id="prev-btn" disabled>
+                  <i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Previous
+                </button>
+                <button type="button" class="btn btn-primary" id="next-btn" disabled>
+                  Next <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- D. PERSONALITY RESULT CARD -->
+            <div id="result-area" hidden>
+              <div class="result-banner">
+                <span class="result-type-code" id="result-code">ENFP</span>
+                <div class="result-emoji" id="result-emoji">✨</div>
+                <h2 id="result-title">The Vibe Curator</h2>
+                <p id="result-desc"></p>
+              </div>
+
+              <div class="result-quote" id="result-quote"></div>
+
+              <div class="detail-grid">
+                <div class="detail-box full">
+                  <h4>✨ Main Personality Characteristics</h4>
+                  <div class="trait-tags" id="result-characteristics"></div>
+                </div>
+                <div class="detail-box">
+                  <h4>🌟 Strengths</h4>
+                  <ul class="detail-list" id="result-strengths"></ul>
+                </div>
+                <div class="detail-box">
+                  <h4>🧩 Possible Weaknesses &amp; Challenges</h4>
+                  <ul class="detail-list" id="result-weaknesses"></ul>
+                </div>
+                <div class="detail-box">
+                  <h4>💬 Social Behaviour</h4>
+                  <p id="result-social"></p>
+                </div>
+                <div class="detail-box">
+                  <h4>📚 Learning &amp; Working Style</h4>
+                  <p id="result-workstyle"></p>
+                </div>
+              </div>
+
+              <div class="axis-breakdown" id="axis-breakdown"></div>
+
+              <div class="result-actions">
+                <button type="button" class="btn btn-primary" id="retake-btn">
+                  <i class="fa-solid fa-rotate-right" aria-hidden="true"></i> Retake Quiz
+                </button>
+                <button type="button" class="btn btn-secondary" id="share-result-btn">
+                  <i class="fa-solid fa-share-nodes" aria-hidden="true"></i> Share My Result
+                </button>
+                <a href="../index.html" class="btn btn-soft">
+                  <i class="fa-solid fa-house" aria-hidden="true"></i> Back to Home
+                </a>
+              </div>
+
+              <p class="quiz-disclaimer">
+                This is an entertainment and self-reflection quiz inspired by the MBTI framework. It is not an official MBTI assessment or psychological diagnosis.
+              </p>
+            </div>
+          </div>
+
+          <!-- Sidebar: Recent Saved Results -->
+          <aside class="surface-card">
+            <span class="section-badge" style="margin-bottom: 8px;">LocalStorage History</span>
+            <h3 style="font-size: 1.25rem; margin-bottom: 6px;">Recent Results</h3>
+            <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 12px;">
+              Your completed personality checks are saved privately in your browser.
+            </p>
+            <div class="history-list" id="personality-history"></div>
+            <button type="button" class="btn btn-ghost btn-sm" id="clear-history-btn" style="width: 100%; margin-top: 16px;" hidden>
+              Clear History
+            </button>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="logo">
+            <span class="logo-mark" aria-hidden="true">✦</span>
+            <div>Vibe<span>Check</span></div>
+          </a>
+          <p>More than just a quiz—your cozy corner for self-discovery, mood check-ins, music vibes, and daily fun.</p>
+        </div>
+
+        <ul class="footer-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="personality.html">Personality Check</a></li>
+          <li><a href="mood.html">Mood Checker</a></li>
+          <li><a href="music.html">Music Vibe</a></li>
+          <li><a href="challenge.html">Random Challenge</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 VibeCheck. All rights reserved.</span>
+        <span>Built with HTML5, CSS3 &amp; Vanilla JavaScript.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/personality.js"></script>
+</body>
+</html>

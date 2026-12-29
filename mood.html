@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mood Checker – VibeCheck</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/mood.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION BAR -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="../index.html" class="logo" aria-label="VibeCheck Home">
+        <span class="logo-mark" aria-hidden="true">✦</span>
+        <div>Vibe<span>Check</span></div>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="personality.html">Personality Check</a></li>
+          <li><a href="mood.html" class="active">Mood Checker</a></li>
+          <li><a href="music.html">Music Vibe</a></li>
+          <li><a href="challenge.html">Random Challenge</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE HEADER -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-card bg-pink">
+          <div>
+            <span class="section-badge">Feature 02 · Daily Check-In</span>
+            <h1>How Are You Feeling Today?</h1>
+            <p>Your mood matters. Let’s find something that matches your vibe.</p>
+          </div>
+          <div class="page-hero-emoji" aria-hidden="true">🌷</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <section class="feature-content">
+      <div class="container">
+        <div class="mood-layout">
+          <div class="surface-card">
+            <!-- A. MOOD SELECTION -->
+            <div id="mood-select-area">
+              <h2 style="font-size: 1.5rem; margin-bottom: 6px; text-align: center;">Pick Your Current Mood</h2>
+              <p style="color: var(--text-muted); font-size: 0.94rem; text-align: center;">
+                Select one mood below, then click <strong>Check My Mood</strong>.
+              </p>
+
+              <div class="mood-cards-five" id="mood-grid" role="group" aria-label="Mood choices"></div>
+
+              <div class="mood-check-actions">
+                <button type="button" class="btn btn-primary btn-lg" id="check-mood-btn" disabled>
+                  Check My Mood <i class="fa-solid fa-sparkles" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- B. MOOD RESULT -->
+            <div id="mood-result-area" hidden>
+              <div class="mood-result-panel">
+                <span class="mood-result-emoji" id="res-emoji" aria-hidden="true">😊</span>
+                <h2 id="res-title">You’re Feeling Happy</h2>
+                <p class="mood-explanation" id="res-explanation"></p>
+                <p class="mood-support" id="res-support"></p>
+
+                <h3 style="font-size: 1.05rem; margin-top: 8px;">3 Suggested Activities for You</h3>
+                <div class="mood-activities-grid" id="res-activities"></div>
+
+                <div class="mood-quote" id="res-quote"></div>
+
+                <div class="result-actions">
+                  <button type="button" class="btn btn-primary" id="choose-another-btn">
+                    <i class="fa-solid fa-rotate-left" aria-hidden="true"></i> Choose Another Mood
+                  </button>
+                  <a href="../index.html" class="btn btn-secondary">
+                    <i class="fa-solid fa-house" aria-hidden="true"></i> Back to Home
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sidebar: Saved Check-Ins -->
+          <aside class="surface-card">
+            <span class="section-badge" style="margin-bottom: 8px;">LocalStorage Log</span>
+            <h3 style="font-size: 1.25rem; margin-bottom: 6px;">Recent Mood Checks</h3>
+            <p style="font-size: 0.86rem; color: var(--text-muted); margin-bottom: 14px;">
+              This tool is for everyday reflection and fun—not medical advice or diagnosis.
+            </p>
+            <div class="history-list" id="mood-history"></div>
+            <button type="button" class="btn btn-ghost btn-sm" id="clear-mood-btn" style="width: 100%; margin-top: 16px;" hidden>
+              Clear Mood History
+            </button>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="logo">
+            <span class="logo-mark" aria-hidden="true">✦</span>
+            <div>Vibe<span>Check</span></div>
+          </a>
+          <p>More than just a quiz—your cozy corner for self-discovery, mood check-ins, music vibes, and daily fun.</p>
+        </div>
+
+        <ul class="footer-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="personality.html">Personality Check</a></li>
+          <li><a href="mood.html">Mood Checker</a></li>
+          <li><a href="music.html">Music Vibe</a></li>
+          <li><a href="challenge.html">Random Challenge</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 VibeCheck. All rights reserved.</span>
+        <span>Built with HTML5, CSS3 &amp; Vanilla JavaScript.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/mood.js"></script>
+</body>
+</html>

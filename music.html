@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Music Vibe – VibeCheck</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/music.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION BAR -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="../index.html" class="logo" aria-label="VibeCheck Home">
+        <span class="logo-mark" aria-hidden="true">✦</span>
+        <div>Vibe<span>Check</span></div>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="personality.html">Personality Check</a></li>
+          <li><a href="mood.html">Mood Checker</a></li>
+          <li><a href="music.html" class="active">Music Vibe</a></li>
+          <li><a href="challenge.html">Random Challenge</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE HEADER -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-card bg-blue">
+          <div>
+            <span class="section-badge">Feature 03 · Music Personality</span>
+            <h1>What’s Your Music Vibe?</h1>
+            <p>Your playlist says a lot about your vibe. Let’s discover yours!</p>
+          </div>
+          <div class="page-hero-emoji" aria-hidden="true">🎧</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <section class="feature-content">
+      <div class="container">
+        <div class="surface-card music-quiz-shell">
+          <!-- A. MUSIC QUIZ -->
+          <div id="music-quiz-area">
+            <div class="progress-header">
+              <span id="mq-counter">Question 1 of 8</span>
+              <span id="mq-percent">0%</span>
+            </div>
+            <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="mq-bar">
+              <div class="progress-fill" id="mq-fill"></div>
+            </div>
+
+            <span class="quiz-dimension-tag">Music Vibe Quiz</span>
+            <h2 class="question-title" id="mq-question">Loading question...</h2>
+
+            <div class="options-list" id="mq-options"></div>
+
+            <div class="quiz-nav">
+              <button type="button" class="btn btn-ghost" id="mq-prev" disabled>
+                <i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Previous
+              </button>
+              <button type="button" class="btn btn-primary" id="mq-next" disabled>
+                Next <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- B & C. MUSIC PERSONALITY RESULT + PLATFORM LINKS -->
+          <div id="music-result-area" hidden>
+            <div class="result-banner">
+              <span class="result-type-code">YOUR MUSIC PERSONALITY</span>
+              <div class="result-emoji" id="mr-emoji">☁️</div>
+              <h2 id="mr-title">CHILL SOUL</h2>
+              <p id="mr-desc"></p>
+            </div>
+
+            <div class="mood-quote" id="mr-quote" style="text-align: center;"></div>
+
+            <div class="music-details-grid">
+              <div class="music-detail-box">
+                <h4>✨ 3 Characteristics</h4>
+                <ul class="detail-list" id="mr-traits"></ul>
+              </div>
+              <div class="music-detail-box">
+                <h4>🎶 Suggested Music Genres</h4>
+                <div class="trait-tags" id="mr-genres"></div>
+              </div>
+            </div>
+
+            <div class="playlist-box">
+              <div class="playlist-icon" aria-hidden="true">📻</div>
+              <div>
+                <small>Matching Playlist Recommendation</small>
+                <strong id="mr-playlist-title"></strong>
+                <p id="mr-playlist-desc"></p>
+              </div>
+            </div>
+
+            <div class="platform-section">
+              <h4>Connect to Music Platforms</h4>
+              <p>Search playlists that match your result on your favourite streaming platform.</p>
+
+              <div class="platform-buttons">
+                <a
+                  id="spotify-link"
+                  class="platform-btn platform-spotify"
+                  href="https://open.spotify.com/search/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <i class="fa-brands fa-spotify" aria-hidden="true"></i> Listen on Spotify
+                </a>
+                <a
+                  id="youtube-link"
+                  class="platform-btn platform-youtube"
+                  href="https://music.youtube.com/search?q="
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <i class="fa-brands fa-youtube" aria-hidden="true"></i> Listen on YouTube Music
+                </a>
+                <a
+                  id="apple-link"
+                  class="platform-btn platform-apple"
+                  href="https://music.apple.com/search?term="
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <i class="fa-brands fa-apple" aria-hidden="true"></i> Listen on Apple Music
+                </a>
+              </div>
+
+              <p class="music-note">
+                Note: These buttons open the platform’s search page in a new tab. VibeCheck does not control your personal music library or play songs inside this website.
+              </p>
+            </div>
+
+            <div class="result-actions">
+              <button type="button" class="btn btn-primary" id="mr-retake">
+                <i class="fa-solid fa-rotate-right" aria-hidden="true"></i> Retake Quiz
+              </button>
+              <a href="../index.html" class="btn btn-secondary">
+                <i class="fa-solid fa-house" aria-hidden="true"></i> Back to Home
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="logo">
+            <span class="logo-mark" aria-hidden="true">✦</span>
+            <div>Vibe<span>Check</span></div>
+          </a>
+          <p>More than just a quiz—your cozy corner for self-discovery, mood check-ins, music vibes, and daily fun.</p>
+        </div>
+
+        <ul class="footer-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="personality.html">Personality Check</a></li>
+          <li><a href="mood.html">Mood Checker</a></li>
+          <li><a href="music.html">Music Vibe</a></li>
+          <li><a href="challenge.html">Random Challenge</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 VibeCheck. All rights reserved.</span>
+        <span>Built with HTML5, CSS3 &amp; Vanilla JavaScript.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/music.js"></script>
+</body>
+</html>

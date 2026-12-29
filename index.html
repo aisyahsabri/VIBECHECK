@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VibeCheck – More Than Just a Quiz</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <!-- Shared Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- A. NAVIGATION BAR -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" aria-label="VibeCheck Home">
+        <span class="logo-mark" aria-hidden="true">✦</span>
+        <div>Vibe<span>Check</span></div>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="pages/personality.html">Personality Check</a></li>
+          <li><a href="pages/mood.html">Mood Checker</a></li>
+          <li><a href="pages/music.html">Music Vibe</a></li>
+          <li><a href="pages/challenge.html">Random Challenge</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- B. HERO SECTION -->
+    <section class="hero-wrapper">
+      <div class="container">
+        <div class="hero">
+          <div class="hero-content">
+            <span class="hero-eyebrow">✨ More Than Just a Quiz</span>
+            <h1>Discover Your <span class="gradient-text">Vibe.</span></h1>
+            <p class="hero-subtitle">
+              Get to know yourself, explore your mood, discover your music and make everyday life a little more interesting.
+            </p>
+            <div class="hero-actions">
+              <a href="#features" class="btn btn-primary btn-lg">
+                Explore VibeCheck <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </a>
+              <a href="#about-us" class="btn btn-secondary btn-lg">
+                About Us
+              </a>
+            </div>
+            <div class="hero-highlights">
+              <span><i class="fa-solid fa-sparkles" aria-hidden="true"></i> 4 interactive tools</span>
+              <span><i class="fa-solid fa-bookmark" aria-hidden="true"></i> Saved locally</span>
+              <span><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i> Mobile-friendly</span>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-hidden="true">
+            <div class="hero-orb">
+              <div class="hero-orb-emoji">🌈</div>
+              <div class="hero-orb-label">Your Space</div>
+              <div class="hero-orb-sub">Self-discovery, simplified</div>
+            </div>
+
+            <div class="float-chip chip-1">
+              <span class="float-chip-icon" style="background: #ede9fe;">🪞</span>
+              <div>Personality<small>16 MBTI types</small></div>
+            </div>
+
+            <div class="float-chip chip-2">
+              <span class="float-chip-icon" style="background: #fce7f3;">🌷</span>
+              <div>Mood Check<small>Daily reflections</small></div>
+            </div>
+
+            <div class="float-chip chip-3">
+              <span class="float-chip-icon" style="background: #e0f2fe;">🎧</span>
+              <div>Music Vibe<small>Curated tracks</small></div>
+            </div>
+
+            <div class="float-chip chip-4">
+              <span class="float-chip-icon" style="background: #eef2ff;">⚡</span>
+              <div>Challenges<small>Fresh daily ideas</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. ABOUT VIBECHECK -->
+    <section class="section" id="what-is">
+      <div class="container">
+        <div class="what-is-card">
+          <div class="what-is-text">
+            <span class="section-badge">About VibeCheck</span>
+            <h2>What is VibeCheck?</h2>
+            <p>
+              VibeCheck is an interactive platform designed to help people discover more about themselves through personality quizzes, mood exploration, music preferences and fun daily challenges.
+            </p>
+            <p>
+              Whether you want to understand your personality, find activities that match your mood, discover your music vibe or try something new, VibeCheck makes self-discovery more enjoyable.
+            </p>
+          </div>
+
+          <div class="pillar-grid">
+            <div class="pillar-item">
+              <span>🧠</span>
+              <strong>Know Yourself</strong>
+              <small>Quick, thoughtful personality insights inspired by MBTI.</small>
+            </div>
+            <div class="pillar-item">
+              <span>💭</span>
+              <strong>Check In</strong>
+              <small>Notice your emotions and find fitting activities.</small>
+            </div>
+            <div class="pillar-item">
+              <span>🎵</span>
+              <strong>Match Your Sound</strong>
+              <small>Find genres and tracks that reflect your current energy.</small>
+            </div>
+            <div class="pillar-item">
+              <span>🎯</span>
+              <strong>Try Something New</strong>
+              <small>Fun everyday prompts built for student life.</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. EXPLORE OUR FEATURES -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Interactive Experiences</span>
+          <h2>Explore Our Features</h2>
+          <p>Each feature has its own dedicated page—pick where you want to start your vibe check today.</p>
+        </div>
+
+        <div class="features-grid">
+          <!-- Card 1: Personality Check -->
+          <article class="feature-card theme-purple">
+            <div class="feature-icon" aria-hidden="true">🪞</div>
+            <span class="feature-number">01 / Personality</span>
+            <h3>Personality Check</h3>
+            <p>Discover your personality through fun questions inspired by the MBTI personality framework.</p>
+            <a href="pages/personality.html" class="btn btn-primary btn-sm">
+              Explore <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </article>
+
+          <!-- Card 2: Mood Checker -->
+          <article class="feature-card theme-pink">
+            <div class="feature-icon" aria-hidden="true">🌷</div>
+            <span class="feature-number">02 / Mood</span>
+            <h3>Mood Checker</h3>
+            <p>Check your current mood and discover activities that match how you feel.</p>
+            <a href="pages/mood.html" class="btn btn-primary btn-sm">
+              Explore <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </article>
+
+          <!-- Card 3: Music Vibe -->
+          <article class="feature-card theme-blue">
+            <div class="feature-icon" aria-hidden="true">🎧</div>
+            <span class="feature-number">03 / Music</span>
+            <h3>Music Vibe</h3>
+            <p>Find your music personality and discover songs that match your vibe.</p>
+            <a href="pages/music.html" class="btn btn-primary btn-sm">
+              Explore <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </article>
+
+          <!-- Card 4: Random Challenge -->
+          <article class="feature-card theme-violet">
+            <div class="feature-icon" aria-hidden="true">⚡</div>
+            <span class="feature-number">04 / Challenge</span>
+            <h3>Random Challenge</h3>
+            <p>Make your day more interesting with random activities and creative challenges.</p>
+            <a href="pages/challenge.html" class="btn btn-primary btn-sm">
+              Explore <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- E. ABOUT US SECTION -->
+    <section class="section about-section" id="about-us">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Who We Are</span>
+          <h2>About Us</h2>
+          <p>
+            VibeCheck was created as an interactive digital platform for people who enjoy entertainment, self-discovery and exploring new experiences.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-box">
+            <span class="about-label"><i class="fa-solid fa-tag" aria-hidden="true"></i> Project Name</span>
+            <h3>VibeCheck – More Than Just a Quiz</h3>
+            <p>
+              A lightweight, browser-based lifestyle web application built with HTML5, CSS3, and vanilla JavaScript. No login required—your preferences and results are saved privately in your browser using LocalStorage.
+            </p>
+          </div>
+
+          <div class="about-box">
+            <span class="about-label"><i class="fa-solid fa-bullseye" aria-hidden="true"></i> Project Objective</span>
+            <h3>Make Self-Discovery Fun &amp; Accessible</h3>
+            <p>
+              To provide university students and young adults with an inviting, clutter-free space to reflect on their personality, check in on their emotions, explore music tastes, and spark creativity through simple daily challenges.
+            </p>
+          </div>
+
+          <div class="about-box full-width">
+            <span class="about-label"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Short Project Description</span>
+            <p>
+              Designed with a modern Generation Z aesthetic, VibeCheck brings together four separate interactive tools—Personality Check, Mood Checker, Music Vibe, and Random Challenge—under one cohesive navigation experience. Everything runs smoothly across desktop, laptop, tablet, and mobile devices.
+            </p>
+          </div>
+
+          <div class="about-box full-width">
+            <span class="about-label"><i class="fa-solid fa-users" aria-hidden="true"></i> Team Members</span>
+            <p>Replace the placeholders below with your actual team member names and roles.</p>
+            <div class="team-grid">
+              <div class="team-card">
+                <div class="team-avatar"><i class="fa-regular fa-user" aria-hidden="true"></i></div>
+                <strong>[Team Member 1 Name]</strong>
+                <small>[Role / Responsibility]</small>
+              </div>
+              <div class="team-card">
+                <div class="team-avatar"><i class="fa-regular fa-user" aria-hidden="true"></i></div>
+                <strong>[Team Member 2 Name]</strong>
+                <small>[Role / Responsibility]</small>
+              </div>
+              <div class="team-card">
+                <div class="team-avatar"><i class="fa-regular fa-user" aria-hidden="true"></i></div>
+                <strong>[Team Member 3 Name]</strong>
+                <small>[Role / Responsibility]</small>
+              </div>
+              <div class="team-card">
+                <div class="team-avatar"><i class="fa-regular fa-user" aria-hidden="true"></i></div>
+                <strong>[Team Member 4 Name]</strong>
+                <small>[Role / Responsibility]</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- F. FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <span class="logo-mark" aria-hidden="true">✦</span>
+            <div>Vibe<span>Check</span></div>
+          </a>
+          <p>More than just a quiz—your cozy corner for self-discovery, mood check-ins, music vibes, and daily fun.</p>
+        </div>
+
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="pages/personality.html">Personality Check</a></li>
+          <li><a href="pages/mood.html">Mood Checker</a></li>
+          <li><a href="pages/music.html">Music Vibe</a></li>
+          <li><a href="pages/challenge.html">Random Challenge</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 VibeCheck. All rights reserved.</span>
+        <span>Built with HTML5, CSS3 &amp; Vanilla JavaScript.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

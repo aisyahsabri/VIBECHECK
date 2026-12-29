@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Random Challenge – VibeCheck</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/challenge.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION BAR -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="../index.html" class="logo" aria-label="VibeCheck Home">
+        <span class="logo-mark" aria-hidden="true">✦</span>
+        <div>Vibe<span>Check</span></div>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="personality.html">Personality Check</a></li>
+          <li><a href="mood.html">Mood Checker</a></li>
+          <li><a href="music.html">Music Vibe</a></li>
+          <li><a href="challenge.html" class="active">Random Challenge</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE HEADER -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-card bg-violet">
+          <div>
+            <span class="section-badge">Feature 04 · 30 Daily Challenges</span>
+            <h1>Your Daily Random Challenge</h1>
+            <p>Step out of your comfort zone and make today a little more interesting!</p>
+          </div>
+          <div class="page-hero-emoji" aria-hidden="true">⚡</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <section class="feature-content">
+      <div class="container">
+        <div class="challenge-layout">
+          <!-- Left: Generator & Active Challenge -->
+          <div class="surface-card">
+            <!-- Initial Prompt -->
+            <div id="challenge-start" class="challenge-start-card">
+              <span class="challenge-start-emoji" aria-hidden="true">🎲</span>
+              <h2>Ready for Today’s Challenge?</h2>
+              <p>Tap the button below to get a random real-life challenge from 30 creative, social, listening, photography, and daily life ideas.</p>
+              <button type="button" class="btn btn-primary btn-lg" id="give-challenge-btn">
+                Give Me a Challenge! <i class="fa-solid fa-sparkles" aria-hidden="true"></i>
+              </button>
+            </div>
+
+            <!-- Active Challenge Card -->
+            <div id="challenge-active" class="challenge-spotlight" hidden>
+              <span class="challenge-emoji" id="ch-emoji" aria-hidden="true">📸</span>
+              <div class="challenge-meta">
+                <span class="mini-badge" id="ch-category">Photography Challenges</span>
+              </div>
+              <h2 id="ch-title">Challenge Title</h2>
+              <p id="ch-desc">Challenge description goes here.</p>
+
+              <div class="challenge-actions">
+                <button type="button" class="btn btn-secondary" id="new-challenge-btn">
+                  <i class="fa-solid fa-shuffle" aria-hidden="true"></i> New Challenge
+                </button>
+                <button type="button" class="btn btn-primary" id="complete-challenge-btn">
+                  <i class="fa-solid fa-check" aria-hidden="true"></i> I’ve Completed It!
+                </button>
+                <a href="../index.html" class="btn btn-soft">
+                  <i class="fa-solid fa-house" aria-hidden="true"></i> Back to Home
+                </a>
+              </div>
+
+              <div id="congrats-banner" class="challenge-congrats" hidden>
+                🎉 Challenge completed! You’re making today count!
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Counter & Categories -->
+          <aside class="surface-card">
+            <span class="section-badge" style="margin-bottom: 8px;">Your Progress</span>
+            <h3 style="font-size: 1.25rem; margin-bottom: 14px;">Completion Counter</h3>
+
+            <div class="stats-row">
+              <div class="stat-card">
+                <strong id="completed-count">0</strong>
+                <small>Completed Total</small>
+              </div>
+              <div class="stat-card">
+                <strong id="total-challenges">30</strong>
+                <small>Total Ideas</small>
+              </div>
+            </div>
+
+            <h4 style="font-size: 0.96rem; margin-top: 6px;">Challenge Categories</h4>
+            <div class="challenge-category-list" id="category-counts"></div>
+
+            <button type="button" class="btn btn-ghost btn-sm" id="reset-counter-btn" style="width: 100%; margin-top: 16px;" hidden>
+              Reset Counter
+            </button>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="logo">
+            <span class="logo-mark" aria-hidden="true">✦</span>
+            <div>Vibe<span>Check</span></div>
+          </a>
+          <p>More than just a quiz—your cozy corner for self-discovery, mood check-ins, music vibes, and daily fun.</p>
+        </div>
+
+        <ul class="footer-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="personality.html">Personality Check</a></li>
+          <li><a href="mood.html">Mood Checker</a></li>
+          <li><a href="music.html">Music Vibe</a></li>
+          <li><a href="challenge.html">Random Challenge</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 VibeCheck. All rights reserved.</span>
+        <span>Built with HTML5, CSS3 &amp; Vanilla JavaScript.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/challenge.js"></script>
+</body>
+</html>

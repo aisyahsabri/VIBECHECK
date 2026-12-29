@@ -1,0 +1,161 @@
+/* ==========================================================================
+   VibeCheck - Music Vibe Styles (css/music.css)
+   ========================================================================== */
+
+.music-quiz-shell {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.music-details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.music-detail-box {
+  background: var(--lavender-soft);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 20px;
+}
+
+.music-detail-box.full {
+  grid-column: 1 / -1;
+}
+
+.music-detail-box h4 {
+  font-size: 0.96rem;
+  color: var(--purple-dark);
+  margin-bottom: 10px;
+}
+
+.music-detail-box p {
+  font-size: 0.93rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.playlist-box {
+  background: var(--blue-soft);
+  border: 1px solid var(--blue-light);
+  border-radius: 18px;
+  padding: 20px;
+  margin-bottom: 22px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.playlist-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 16px;
+  background: var(--white);
+  display: grid;
+  place-items: center;
+  font-size: 1.6rem;
+  flex-shrink: 0;
+  box-shadow: var(--shadow-sm);
+}
+
+.playlist-box small {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #0369a1;
+  margin-bottom: 2px;
+}
+
+.playlist-box strong {
+  display: block;
+  font-size: 1.08rem;
+  color: var(--text-main);
+}
+
+.playlist-box p {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin: 2px 0 0;
+}
+
+.platform-section {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 24px;
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.platform-section h4 {
+  font-size: 1.06rem;
+  margin-bottom: 6px;
+}
+
+.platform-section > p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 18px;
+}
+
+.platform-buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.platform-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 16px;
+  border-radius: 14px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: var(--shadow-sm);
+}
+
+.platform-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.platform-spotify {
+  background: #1db954;
+  color: #ffffff;
+}
+
+.platform-youtube {
+  background: #ff0033;
+  color: #ffffff;
+}
+
+.platform-apple {
+  background: linear-gradient(135deg, #fa2d48 0%, #c026d3 100%);
+  color: #ffffff;
+}
+
+.music-note {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 14px;
+}
+
+@media (max-width: 720px) {
+  .music-details-grid,
+  .platform-buttons {
+    grid-template-columns: 1fr;
+  }
+
+  .playlist-box {
+    flex-direction: column;
+    text-align: center;
+  }
+}
