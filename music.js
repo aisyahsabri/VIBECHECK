@@ -101,7 +101,11 @@ const musicPersonalities = {
     quote: '“Peace is its own kind of favourite song.”',
     playlistTitle: 'Slow Mornings & Soft Focus',
     playlistDesc: 'Warm lo-fi loops, mellow R&B, and gentle instrumentals for studying or unwinding.',
-    searchQuery: 'chill lofi relaxing playlist'
+    searchQuery: 'chill lofi relaxing playlist',
+    trendingSongs: [
+      { title: 'Snooze', artist: 'SZA', emoji: '☁️', vibe: 'Smooth, laid-back R&B perfect for unwinding.' },
+      { title: 'Glue Song', artist: 'beabadoobee', emoji: '🍵', vibe: 'Soft, cozy acoustic sweetness for quiet days.' }
+    ]
   },
   sad: {
     emoji: '🌧️',
@@ -113,7 +117,11 @@ const musicPersonalities = {
     quote: '“Good music says the things we couldn’t quite put into words.”',
     playlistTitle: 'Midnight Feelings & Rainy Windows',
     playlistDesc: 'Heartfelt vocals, soft piano, and reflective tracks for late-night thoughts.',
-    searchQuery: 'emotional sad songs playlist'
+    searchQuery: 'emotional sad songs playlist',
+    trendingSongs: [
+      { title: 'WILDFLOWER', artist: 'Billie Eilish', emoji: '🌧️', vibe: 'Deep, vulnerable, late-night headphones track.' },
+      { title: 'Glimpse of Us', artist: 'Joji', emoji: '🎹', vibe: 'Heartfelt piano ballad for emotional resets.' }
+    ]
   },
   main: {
     emoji: '⚡',
@@ -125,7 +133,11 @@ const musicPersonalities = {
     quote: '“Turn the volume up and walk like it’s your opening scene.”',
     playlistTitle: 'Confidence Boost & Golden Walk',
     playlistDesc: 'High-energy hooks, hype rhythms, and feel-good anthems to own your day.',
-    searchQuery: 'upbeat energetic confidence boost playlist'
+    searchQuery: 'upbeat energetic confidence boost playlist',
+    trendingSongs: [
+      { title: 'Espresso', artist: 'Sabrina Carpenter', emoji: '☕', vibe: 'Playful, confident, instant mood lifter.' },
+      { title: 'Super Shy', artist: 'NewJeans', emoji: '⚡', vibe: 'Bouncy feel-good energy for daily walks.' }
+    ]
   },
   romantic: {
     emoji: '🌙',
@@ -137,7 +149,11 @@ const musicPersonalities = {
     quote: '“Some songs feel just like a lavender sunset in slow motion.”',
     playlistTitle: 'Soft Glow & Daydream Hour',
     playlistDesc: 'Airy vocals, shimmering synths, and sweet melodies made for dreaming.',
-    searchQuery: 'soft romantic dreamy playlist'
+    searchQuery: 'soft romantic dreamy playlist',
+    trendingSongs: [
+      { title: 'Die With A Smile', artist: 'Lady Gaga & Bruno Mars', emoji: '🌙', vibe: 'Cinematic, timeless romantic duet energy.' },
+      { title: 'Golden Hour', artist: 'JVKE', emoji: '🌅', vibe: 'Dreamy piano build made for sunset thoughts.' }
+    ]
   },
   adventurous: {
     emoji: '🧭',
@@ -149,7 +165,11 @@ const musicPersonalities = {
     quote: '“The best song you’ve ever heard might be in a genre you haven’t tried yet.”',
     playlistTitle: 'Sound Discovery & Hidden Gems',
     playlistDesc: 'An eclectic mix of indie finds, alternative beats, and fresh global tracks.',
-    searchQuery: 'alternative indie mixed genre playlist'
+    searchQuery: 'alternative indie mixed genre playlist',
+    trendingSongs: [
+      { title: 'APT.', artist: 'ROSÉ & Bruno Mars', emoji: '🎉', vibe: 'High-energy global pop-rock crossover hit.' },
+      { title: 'Feels Like Summer', artist: 'Childish Gambino', emoji: '🧭', vibe: 'Unique, atmospheric groove with chill warmth.' }
+    ]
   }
 };
 
@@ -250,6 +270,34 @@ function showResult(resultKey) {
 
   document.getElementById('mr-playlist-title').textContent = profile.playlistTitle;
   document.getElementById('mr-playlist-desc').textContent = profile.playlistDesc;
+
+  // Render 2 trending song recommendations matching this vibe
+  const trendingEl = document.getElementById('mr-trending-songs');
+  trendingEl.innerHTML = profile.trendingSongs
+    .map((song) => {
+      const songQuery = encodeURIComponent(`${song.title} ${song.artist}`);
+      return `
+        <article class="trending-song-card">
+          <div class="trending-song-top">
+            <div class="trending-song-emoji" aria-hidden="true">${song.emoji}</div>
+            <div class="trending-song-info">
+              <strong>${song.title}</strong>
+              <span>${song.artist}</span>
+            </div>
+          </div>
+          <p class="trending-song-vibe">${song.vibe}</p>
+          <div class="trending-song-links">
+            <a class="song-link-pill spotify" href="https://open.spotify.com/search/${songQuery}" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-spotify" aria-hidden="true"></i> Spotify
+            </a>
+            <a class="song-link-pill youtube" href="https://music.youtube.com/search?q=${songQuery}" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-youtube" aria-hidden="true"></i> YouTube Music
+            </a>
+          </div>
+        </article>
+      `;
+    })
+    .join('');
 
   // Set direct URL-encoded search links for Spotify, YouTube Music, and Apple Music
   document.getElementById('spotify-link').href = `https://open.spotify.com/search/${encodedQuery}`;

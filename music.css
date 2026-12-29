@@ -148,9 +148,127 @@
   margin-top: 14px;
 }
 
+/* Trending Song Picks */
+.trending-section {
+  background: var(--lavender-soft);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 22px;
+  margin-bottom: 22px;
+}
+
+.trending-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.trending-header h4 {
+  font-size: 1.02rem;
+  color: var(--purple-dark);
+  margin: 0;
+}
+
+.trending-header small {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.trending-songs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.trending-song-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: var(--shadow-sm);
+}
+
+.trending-song-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.trending-song-emoji {
+  width: 44px;
+  height: 44px;
+  border-radius: 13px;
+  background: var(--grad-soft);
+  display: grid;
+  place-items: center;
+  font-size: 1.35rem;
+  flex-shrink: 0;
+}
+
+.trending-song-info strong {
+  display: block;
+  font-size: 0.98rem;
+  color: var(--text-main);
+}
+
+.trending-song-info span {
+  display: block;
+  font-size: 0.83rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.trending-song-vibe {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.trending-song-links {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: auto;
+}
+
+.song-link-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.song-link-pill:hover {
+  transform: translateY(-1px);
+  opacity: 0.92;
+}
+
+.song-link-pill.spotify {
+  background: #e6f9ed;
+  color: #15803d;
+}
+
+.song-link-pill.youtube {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
 @media (max-width: 720px) {
   .music-details-grid,
-  .platform-buttons {
+  .platform-buttons,
+  .trending-songs-grid {
     grid-template-columns: 1fr;
   }
 
